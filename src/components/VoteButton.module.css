@@ -1,0 +1,45 @@
+.voteBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 52px;
+  min-height: 56px;
+  border-radius: 8px;
+  border: 1.5px solid var(--gray-200);
+  background-color: #ffffff;
+  color: var(--gray-500);
+  font-weight: 600;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+  padding: 8px 4px;
+}
+
+.voteBtn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background-color: var(--primary-light);
+}
+
+.voted {
+  border-color: var(--primary);
+  background-color: var(--primary-light);
+  color: var(--primary);
+}
+
+.pending {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.count {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.arrow {
+  width: 14px;
+  height: 14px;
+}

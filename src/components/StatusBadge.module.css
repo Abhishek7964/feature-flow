@@ -1,0 +1,39 @@
+.badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* One class per status */
+.open {
+  background-color: var(--gray-100);
+  color: var(--gray-600);
+}
+
+.underreview {
+  background-color: #f3e8ff;
+  color: #7e22ce;
+}
+
+.planned {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.inprogress {
+  background-color: #fef9c3;
+  color: #a16207;
+}
+
+.done {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.closed {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}

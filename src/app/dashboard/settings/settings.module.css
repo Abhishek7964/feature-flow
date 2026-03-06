@@ -1,0 +1,192 @@
+.page {
+  max-width: 800px;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 0.25rem;
+}
+
+.subheading {
+  font-size: 0.875rem;
+  color: var(--gray-400);
+}
+
+/* ─── Section ───────────────────────────────────────────────── */
+.section {
+  margin-bottom: 2rem;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 0.25rem;
+}
+
+.sectionSubtitle {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+}
+
+/* ─── Card ──────────────────────────────────────────────────── */
+.card {
+  background-color: #ffffff;
+  border: 1px solid var(--gray-200);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ─── App Info Grid ─────────────────────────────────────────── */
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.infoItem {
+  padding: 1.25rem 1.5rem;
+  border-right: 1px solid var(--gray-100);
+  border-bottom: 1px solid var(--gray-100);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.infoItem:nth-child(3n) {
+  border-right: none;
+}
+
+.infoLabel {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.infoValue {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+/* ─── Board List ────────────────────────────────────────────── */
+.boardList {
+  display: flex;
+  flex-direction: column;
+}
+
+.boardItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--gray-100);
+  transition: background-color 0.15s;
+}
+
+.boardItem:last-child {
+  border-bottom: none;
+}
+
+.boardItem:hover {
+  background-color: var(--gray-50);
+}
+
+.boardInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.boardIcon {
+  width: 36px;
+  height: 36px;
+  background-color: var(--primary-light);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.boardName {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray-800);
+  margin-bottom: 0.1rem;
+}
+
+.boardSlug {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  font-family: monospace;
+}
+
+.boardMeta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.boardCount {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+  background-color: var(--gray-100);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+/* ─── Tech Stack ────────────────────────────────────────────── */
+.stackGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.stackItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.1rem 1.5rem;
+  border-right: 1px solid var(--gray-100);
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.stackItem:nth-child(3n) {
+  border-right: none;
+}
+
+.stackIcon {
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.stackLabel {
+  font-size: 0.7rem;
+  color: var(--gray-400);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.15rem;
+}
+
+.stackValue {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gray-800);
+}

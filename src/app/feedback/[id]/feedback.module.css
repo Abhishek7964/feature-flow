@@ -1,0 +1,256 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--gray-50);
+}
+
+.main {
+  flex: 1;
+  margin-left: 260px;
+  padding: 2rem 2.5rem;
+}
+
+.container {
+  max-width: 720px;
+}
+
+.backLink {
+  display: inline-block;
+  font-size: 0.875rem;
+  color: var(--gray-400);
+  margin-bottom: 1.5rem;
+  transition: color 0.15s;
+}
+
+.backLink:hover {
+  color: var(--primary);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.postSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ─── Post Card ─────────────────────────────────────────────── */
+.card {
+  background-color: #ffffff;
+  border: 1px solid var(--gray-200);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.topMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.boardTag {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--primary);
+  background-color: var(--primary-light);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: var(--gray-600);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.authorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--gray-400);
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--gray-100);
+  margin-bottom: 1.25rem;
+}
+
+.avatar {
+  border-radius: 50%;
+}
+
+.authorName {
+  font-weight: 500;
+  color: var(--gray-600);
+}
+
+.dot {
+  color: var(--gray-300);
+}
+
+.date {
+  color: var(--gray-400);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.adminAction {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.adminLabel {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+/* ─── Comments ──────────────────────────────────────────────── */
+.commentsSection {
+  background-color: #ffffff;
+  border: 1px solid var(--gray-200);
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.commentsTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 1.25rem;
+}
+
+.loginPrompt {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+  background-color: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.loginLink {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.loginLink:hover {
+  text-decoration: underline;
+}
+
+/* ─── Skeleton ──────────────────────────────────────────────── */
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeletonCard {
+  background-color: var(--gray-50);
+  border: 1px solid var(--gray-100);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.skeletonHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.skeletonAvatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--gray-200);
+}
+
+.skeletonName {
+  width: 100px;
+  height: 10px;
+  border-radius: 999px;
+  background-color: var(--gray-200);
+}
+
+.skeletonLine {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background-color: var(--gray-200);
+  margin-bottom: 0.4rem;
+}
+
+.skeletonLineShort {
+  width: 65%;
+  height: 10px;
+  border-radius: 999px;
+  background-color: var(--gray-200);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.skeletonBack {
+  width: 120px;
+  height: 12px;
+  margin-bottom: 1.5rem;
+  border-radius: 999px;
+  background-color: var(--gray-200);
+}
+
+.skeletonTag {
+  width: 80px;
+  height: 20px;
+  border-radius: 999px;
+  background-color: var(--gray-200);
+  margin-bottom: 0.75rem;
+}
+
+.skeletonTitle {
+  width: 70%;
+  height: 24px;
+  border-radius: 6px;
+  background-color: var(--gray-200);
+  margin-bottom: 1rem;
+}
+
+.skeletonSubtitle {
+  width: 140px;
+  height: 16px;
+  border-radius: 999px;
+  background-color: var(--gray-200);
+  margin-bottom: 1.25rem;
+}

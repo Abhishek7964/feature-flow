@@ -1,0 +1,214 @@
+.page {
+  max-width: 1000px;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 0.25rem;
+}
+
+.subheading {
+  font-size: 0.875rem;
+  color: var(--gray-400);
+}
+
+/* ─── Stats Grid ────────────────────────────────────────────── */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  background-color: #ffffff;
+  border: 1px solid var(--gray-200);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border-top: 3px solid transparent;
+}
+
+.blue {
+  border-top-color: #3b82f6;
+}
+.indigo {
+  border-top-color: #6366f1;
+}
+.purple {
+  border-top-color: #a855f7;
+}
+.green {
+  border-top-color: #22c55e;
+}
+
+.statIcon {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--gray-900);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+  font-weight: 500;
+}
+
+/* ─── Grid ──────────────────────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid var(--gray-200);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 1.25rem;
+}
+
+/* ─── Status List ───────────────────────────────────────────── */
+.statusList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.statusLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 120px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.statusOpen {
+  background-color: var(--gray-400);
+}
+.statusUnderReview {
+  background-color: #a855f7;
+}
+.statusPlanned {
+  background-color: #3b82f6;
+}
+.statusInProgress {
+  background-color: #f59e0b;
+}
+.statusDone {
+  background-color: #22c55e;
+}
+.statusClosed {
+  background-color: #ef4444;
+}
+
+.statusName {
+  font-size: 0.8rem;
+  color: var(--gray-600);
+}
+
+.statusRight {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.statusBar {
+  height: 6px;
+  background-color: var(--primary);
+  border-radius: 999px;
+  min-width: 4px;
+  opacity: 0.6;
+  transition: width 0.3s ease;
+}
+
+.statusCount {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  min-width: 20px;
+  text-align: right;
+}
+
+/* ─── Recent Feedback ───────────────────────────────────────── */
+.recentList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.recentItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.recentItem:last-child {
+  border-bottom: none;
+}
+
+.recentInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.recentTitle {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--gray-800);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 0.2rem;
+}
+
+.recentMeta {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+}
+
+.recentCounts {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  flex-shrink: 0;
+}
